@@ -1,183 +1,361 @@
-<!DOCTYPE HTML>
-<!--
-	Solid State by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Yiannis | All things data portfolio</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ioannis (Yiannis) Androulakis — Principal Data Scientist &amp; Applied AI Consultant</title>
+  <meta name="description" content="PhD Physicist turned Principal Data Scientist. Fractional &amp; consulting support in Bayesian modeling, production ML under noisy/low data, conformal prediction, and grounded RAG systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">IA<span class="brand-dot">.</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Consulting</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#projects">Open Source</a>
+        <a href="#research">Research &amp; Patents</a>
+        <a href="#contact" class="nav-cta">Get in touch</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#services">Consulting</a>
+      <a href="#case-studies">Case Studies</a>
+      <a href="#projects">Open Source</a>
+      <a href="#research">Research &amp; Patents</a>
+      <a href="#contact">Get in touch</a>
+    </nav>
+  </header>
 
-		<!-- Page Wrapper -->
-			<div id="page-wrapper">
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Remote Fractional Data Science &amp; Applied AI Consulting</p>
+        <h1>
+          High-stakes modeling for teams with <em>messy data</em>, tight margins, and real production needs.
+        </h1>
+        <p class="hero-lead">
+          I'm <strong>Ioannis (Yiannis) Androulakis, PhD</strong> — an Expert Data Scientist and former Principal Research Scientist with 15+ years turning physics, statistics, and machine learning into measurable business impact. I help teams design stable ML systems, quantify uncertainty, and ship grounded AI tools.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Discuss a project</a>
+          <a href="#case-studies" class="btn btn-secondary">View selected work</a>
+          <!-- TODO: Upload your sanitized PDF resume (no work email) and update href -->
+          <a href="resume.pdf" class="btn btn-ghost">Download Resume</a>
+        </div>
 
-				<!-- Header -->
-					<header id="header" class="alt">
-						<h1><a href="index.html">Data Science Portfolio</a></h1>
-						<nav>
-							<a href="#menu">Menu</a>
-						</nav>
-					</header>
+        <dl class="metrics-strip">
+          <div>
+            <dt>$880K–$3.0M</dt>
+            <dd>Projected annual savings from multi-stage production ML architecture</dd>
+          </div>
+          <div>
+            <dt>$735K / mo</dt>
+            <dd>Monthly arrears identified by conformalized forecasting pipeline</dd>
+          </div>
+          <div>
+            <dt>3 Granted / 3 Pending</dt>
+            <dd>Patents spanning thermal comfort ML, HRV sensing &amp; engineered systems</dd>
+          </div>
+          <div>
+            <dt>6,812 Citations</dt>
+            <dd>h-index 29 · i10-index 49 (2,097 citations since 2021)</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
 
-				<!-- Menu -->
-					<nav id="menu">
-						<div class="inner">
-							<h2>Menu</h2>
-							<ul class="links">
-								<li><a href="index.html">Home</a></li>
-								<!-- <li><a href="generic.html">Generic</a></li>
-								<li><a href="elements.html">Elements</a></li> -->
-								<!-- <li><a href="#">Log In</a></li> -->
-								<!-- <li><a href="#">Sign Up</a></li> -->
-							</ul>
-							<a href="#" class="close">Close</a>
-						</div>
-					</nav>
+    <!-- Services -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How I Work</p>
+          <h2>Targeted remote engagements without the full-time overhead.</h2>
+          <p class="section-sub">
+            Available for part-time retainers, architecture reviews, and scoped advisory projects.
+          </p>
+        </div>
 
-				<!-- Banner -->
-					<section id="banner">
-						<div class="inner">
-							<div class="logo"><span class="icon fa-gem"></span></div>
-							<h2>My name is Yiannis</h2>
-							<p> A physicist & materials scientist converted to all things data. This page contains samples of my work.</p>
-						</div>
-					</section>
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-index">01</span>
+            <h3>Production ML Under Low / Noisy Data</h3>
+            <p>Multi-stage architectures, semi-supervised labeling strategies (when ground truth is expensive), and calibration pipelines that hold up after launch.</p>
+            <ul class="tag-list">
+              <li>Scikit-learn</li>
+              <li>LightGBM / XGBoost</li>
+              <li>Polars</li>
+            </ul>
+          </article>
 
-				<!-- Wrapper -->
-					<section id="wrapper">
+          <article class="card">
+            <span class="card-index">02</span>
+            <h3>Bayesian Modeling &amp; Uncertainty</h3>
+            <p>Hierarchical forecasting, conformal prediction intervals, executive KPI target-setting, and automated anomaly detection with proper statistical checks.</p>
+            <ul class="tag-list">
+              <li>PyMC</li>
+              <li>Conformal Prediction</li>
+              <li>Time Series</li>
+            </ul>
+          </article>
 
-						<!-- One -->
-							<section id="one" class="wrapper spotlight style1">
-								<div class="inner">
-									<a href="concrete_data.html" class="image"><img src="images/concrete.jpg" alt="" /></a>
-									<div class="content">
-										<h2 class="major">Analysis of compressive strength of concrete.</h2>
-										<p> The compressive strength of concrete is a highly non-linear function of multiple parameters, such as ageing time and cement concentration. I demonstrate how to use Scikit's pipeline to construct a simple auto-ML functionality and compare the performance of multiple regressors.   <br> Note: a <a href="concrete_profile_report.html">full profile of the dataset is available here</a>  and was created by using the <a href="https://github.com/pandas-profiling/pandas-profiling">pandas_profiling</a> project. </p>
-										<a href="concrete_data.html" class="special">Learn more</a>
-									</div>
-								</div>
-							</section>
+          <article class="card">
+            <span class="card-index">03</span>
+            <h3>Applied GenAI &amp; Technical Advisory</h3>
+            <p>Grounded retrieval-augmented generation (RAG), evaluation workflows, prototype-to-production roadmaps, and hands-on mentoring for growing DS teams.</p>
+            <ul class="tag-list">
+              <li>RAG / LangGraph</li>
+              <li>Python &amp; Go</li>
+              <li>Architecture Review</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
 
-						<!-- Two -->
-							<section id="two" class="wrapper alt spotlight style2">
-								<div class="inner">
-									<a href="diabetes_prevalence_NCD.html" class="image"><img src="images/diabetes.jpg" alt="" /></a>
-									<div class="content">
-										<h2 class="major">Effect size on age-standardized data of prevalence of diabetes.</h2>
-										<p>We often rely too much on the the p-value of hypothesis testing. I demonstrate a case where the p-value is misleading and what to watch out for in your data. Here is a <a href="diabetes_prevalence_time_map.html">teaser</a>, built with <a href="https://plotly.com/python/plotly-express/">Plotly</a>, of how diabetes prevalence evolved over time.</p>
-										<a href="diabetes_prevalence_NCD.html" class="special">Learn more</a>
-									</div>
-								</div>
-							</section>
+    <!-- Industry Case Studies -->
+    <section id="case-studies" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Selected Impact</p>
+          <h2>Production systems &amp; applied research case studies.</h2>
+          <p class="section-sub">High-level summaries of systems led across energy utilities and automotive R&amp;D.</p>
+        </div>
 
-						<!-- Three -->
-							<section id="three" class="wrapper spotlight style3">
-								<div class="inner">
-									<a href="diabetic.html" class="image"><img src="images/diabetic.jpg" alt="" /></a>
-									<div class="content">
-										<h2 class="major">Diabetes patient record: time series analysis and forecasting.</h2>
-										<p> This is a time series analysis of recorded blood glucose (BG) measurements of a diabetes patient. I develop a simple model with gradient boosted trees where knowledge of the history of BG is used to predict the next measurement. The model is then compared with the predictions of Facebook's Prophet package. Disclaimer: the analysis is not intended to give medical advise!</p>
-										<a href="diabetic.html" class="special">Learn more</a>
-									</div>
-								</div>
-							</section> 
+        <div class="case-grid">
+          <article class="case-card">
+            <div class="case-meta">
+              <span>Energy Utility · Team of 6</span>
+              <span class="badge">$880K–$3.0M / yr impact</span>
+            </div>
+            <h3>Multi-Stage Stability Architecture for Critical Infrastructure</h3>
+            <p>Led a cross-functional team of 6 data scientists and engineers to replace brittle single-model predictions with a multi-stage architecture that reduces false positives and maintains statistical stability despite low data volume and quality.</p>
+          </article>
 
-						<!-- Four -->
-<!--							<section id="four" class="wrapper alt style1">
-								<div class="inner">
-									<h2 class="major">Vitae phasellus</h2>
-									<p>Cras mattis ante fermentum, malesuada neque vitae, eleifend erat. Phasellus non pulvinar erat. Fusce tincidunt, nisl eget mattis egestas, purus ipsum consequat orci, sit amet lobortis lorem lacus in tellus. Sed ac elementum arcu. Quisque placerat auctor laoreet.</p>
-									<section class="features">
-										<article>
-											<a href="#" class="image"><img src="images/pic04.jpg" alt="" /></a>
-											<h3 class="major">Sed feugiat lorem</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
-										</article>
-										<article>
-											<a href="#" class="image"><img src="images/pic05.jpg" alt="" /></a>
-											<h3 class="major">Nisl placerat</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
-										</article>
-										<article>
-											<a href="#" class="image"><img src="images/pic06.jpg" alt="" /></a>
-											<h3 class="major">Ante fermentum</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
-										</article>
-										<article>
-											<a href="#" class="image"><img src="images/pic07.jpg" alt="" /></a>
-											<h3 class="major">Fusce consequat</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
-										</article>
-									</section>
-									<ul class="actions">
-										<li><a href="#" class="button">Browse All</a></li>
-									</ul>
-								</div>
-							</section>
+          <article class="case-card">
+            <div class="case-meta">
+              <span>Energy Utility · Lead of 2</span>
+              <span class="badge">$735K / mo arrears identified</span>
+            </div>
+            <h3>Behavioral Forecasting (BeFore) &amp; Vulnerable Customer Targeting (SolV)</h3>
+            <p>Architected cooperating ML pipelines combining churn-with-arrears probability, conformalized arrears prediction intervals, and account lifetime estimation — paired with proactive financial-assistance targeting that also cut call durations in pilot testing.</p>
+          </article>
 
-					</section>
--->
-				<!-- Footer -->
-<!--					<section id="footer">
-						<div class="inner">
-							<h2 class="major">Get in touch</h2>
-							<p>Cras mattis ante fermentum, malesuada neque vitae, eleifend erat. Phasellus non pulvinar erat. Fusce tincidunt, nisl eget mattis egestas, purus ipsum consequat orci, sit amet lobortis lorem lacus in tellus. Sed ac elementum arcu. Quisque placerat auctor laoreet.</p>
-							<form method="post" action="#">
-								<div class="fields">
-									<div class="field">
-										<label for="name">Name</label>
-										<input type="text" name="name" id="name" />
-									</div>
-									<div class="field">
-										<label for="email">Email</label>
-										<input type="email" name="email" id="email" />
-									</div>
-									<div class="field">
-										<label for="message">Message</label>
-										<textarea name="message" id="message" rows="4"></textarea>
-									</div>
-								</div>
-								<ul class="actions">
-									<li><input type="submit" value="Send Message" /></li>
-								</ul>
-							</form>
-							<ul class="contact">
-								<li class="icon solid fa-home">
-									Untitled Inc<br />
-									1234 Somewhere Road Suite #2894<br />
-									Nashville, TN 00000-0000
-								</li>
-								<li class="icon solid fa-phone">(000) 000-0000</li>
-								<li class="icon solid fa-envelope"><a href="#">information@untitled.tld</a></li>
-								<li class="icon brands fa-twitter"><a href="#">twitter.com/untitled-tld</a></li>
-								<li class="icon brands fa-facebook-f"><a href="#">facebook.com/untitled-tld</a></li>
-								<li class="icon brands fa-instagram"><a href="#">instagram.com/untitled-tld</a></li>
-							</ul>
-							<ul class="copyright">
-								<li>&copy; Untitled Inc. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-							</ul>
-						</div>
-					</section>
+          <article class="case-card">
+            <div class="case-meta">
+              <span>Energy Utility · Lead of 3</span>
+              <span class="badge">&gt;$1 net profit &amp; &gt;$2 lift / call</span>
+            </div>
+            <h3>Negative Pseudo-Tagging (NPT) for High-Cost Labeling</h3>
+            <p>Designed a semi-supervised methodology (NPT) to identify promising marketing candidates without absorbing the high cost of blind sales pitches, then trained an ensemble of targeting models delivering positive net profit per call.</p>
+          </article>
 
-			</div>
--->
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+          <article class="case-card">
+            <div class="case-meta">
+              <span>Automotive R&amp;D · Gentherm</span>
+              <span class="badge">2 granted · 3 pending patents</span>
+            </div>
+            <h3>Human Perception &amp; Dynamic Thermal Comfort ML</h3>
+            <p>Built supervised and unsupervised models on imbalanced physiological and cabin-sensor data—including heart rate variability as a probe for thermal comfort—backed by designed human-subject perception studies and on-road vehicle data pipelines.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-	</body>
+    <!-- Open Source & Portfolio Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">GitHub · @codeja3</p>
+          <h2>Recent open-source builds &amp; prototypes.</h2>
+          <p class="section-sub">Active projects spanning RAG evaluation, local-first software in Python &amp; Go, and quantitative tooling.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="repo-card">
+            <div class="repo-top">
+              <h3><a href="https://github.com/codeja3/jwrag" target="_blank" rel="noopener">jwrag</a></h3>
+              <span class="mono-pill">Python · 2026</span>
+            </div>
+            <p>Judgement-weighted Retrieval-Augmented Generation (RAG) application exploring weighted evidence aggregation for more reliable LLM responses.</p>
+            <div class="repo-links">
+              <a href="https://github.com/codeja3/jwrag" target="_blank" rel="noopener">View repository &rarr;</a>
+            </div>
+          </article>
+
+          <article class="repo-card">
+            <div class="repo-top">
+              <h3><a href="https://github.com/codeja3/SpendSight" target="_blank" rel="noopener">SpendSight</a></h3>
+              <span class="mono-pill">Go + Python · 2026</span>
+            </div>
+            <p>Local-first personal spending tracker combining a Go backend with Python analytics—built for privacy, speed, and full ownership of financial data.</p>
+            <div class="repo-links">
+              <a href="https://github.com/codeja3/SpendSight" target="_blank" rel="noopener">View repository &rarr;</a>
+            </div>
+          </article>
+
+          <article class="repo-card">
+            <div class="repo-top">
+              <h3><a href="https://github.com/codeja3/Macro-Economic-Scenario-Tester" target="_blank" rel="noopener">Macro-Economic-Scenario-Tester</a></h3>
+              <span class="mono-pill">Python · MIT · 2026</span>
+            </div>
+            <p>Scenario-testing sandbox for exploring how macroeconomic assumptions propagate through modeled outcomes and risk profiles.</p>
+            <div class="repo-links">
+              <a href="https://github.com/codeja3/Macro-Economic-Scenario-Tester" target="_blank" rel="noopener">View repository &rarr;</a>
+            </div>
+          </article>
+
+          <article class="repo-card">
+            <div class="repo-top">
+              <h3><a href="https://github.com/codeja3/NutriVault" target="_blank" rel="noopener">NutriVault</a></h3>
+              <span class="mono-pill">Python · 2026</span>
+            </div>
+            <p>Local personal and family nutrition tracker demonstrating practical data modeling and lightweight app design.</p>
+            <div class="repo-links">
+              <a href="https://github.com/codeja3/NutriVault" target="_blank" rel="noopener">View repository &rarr;</a>
+            </div>
+          </article>
+
+          <article class="repo-card">
+            <div class="repo-top">
+              <h3><a href="https://github.com/codeja3/simple_rag" target="_blank" rel="noopener">simple_rag</a></h3>
+              <span class="mono-pill">Python · 2025</span>
+            </div>
+            <p>Minimal, transparent RAG implementation stripped down to core retrieval and generation mechanics.</p>
+            <div class="repo-links">
+              <a href="https://github.com/codeja3/simple_rag" target="_blank" rel="noopener">View repository &rarr;</a>
+            </div>
+          </article>
+
+          <article class="repo-card">
+            <div class="repo-top">
+              <h3><a href="https://github.com/codeja3/Chatbot" target="_blank" rel="noopener">Chatbot</a></h3>
+              <span class="mono-pill">LangChain / LangGraph · 2025</span>
+            </div>
+            <p>Conversational agent prototype built with LangChain and LangGraph exploring stateful orchestration.</p>
+            <div class="repo-links">
+              <a href="https://github.com/codeja3/Chatbot" target="_blank" rel="noopener">View repository &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <details class="archive-details">
+          <summary>Earlier foundational notebooks (2021)</summary>
+          <ul class="archive-list">
+            <li><a href="diabetes_prevalence_NCD.html">Effect Size vs. p-Values on NCD Diabetes Prevalence</a> · <a href="diabetes_prevalence_time_map.html">Interactive Plotly Map</a></li>
+            <li><a href="diabetic.html">Blood Glucose Time-Series Forecasting (XGBoost vs. Prophet)</a></li>
+            <li><a href="concrete_data.html">Concrete Compressive Strength Regression Pipelines</a> · <a href="concrete_profile_report.html">EDA Report</a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Research & Patents -->
+    <section id="research" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Academic &amp; IP Foundation</p>
+          <h2>Published science before data science.</h2>
+          <p class="section-sub">
+            I publish under <strong>John Androulakis</strong> in physics and materials science. That training shapes how I approach experimental design, small-sample inference, and skeptical validation.
+          </p>
+        </div>
+
+        <div class="research-grid">
+          <div class="research-box">
+            <h3>Selected Publications &amp; Impact</h3>
+            <p class="pub-stats">
+              <strong>6,812 citations</strong> (2,097 since 2021) &middot; <strong>h-index 29</strong> &middot; <strong>i10-index 49</strong>
+            </p>
+            <ul class="pub-list">
+              <li>
+                <strong>J. Am. Chem. Soc. (2015)</strong> — Valence band modifications and nanostructured SnTe thermoelectric systems.
+              </li>
+              <li>
+                <strong>J. Am. Chem. Soc. (2011)</strong> — High-performance nanostructured PbS &amp; PbSe thermoelectrics via second-phase engineering.
+              </li>
+              <li>
+                <strong>J. Am. Chem. Soc. (2007)</strong> — Spinodal decomposition and nucleation-growth nanostructuring in PbTe–PbS systems.
+              </li>
+              <li>
+                <strong>Adv. Mater. (2006)</strong> — Nanostructured quaternary tellurides (LAST) for high-temperature energy conversion.
+              </li>
+            </ul>
+            <p class="pub-note">
+              <a href="https://scholar.google.com/citations?hl=en&user=a65ig8QAAAAJ&view_op=list_works" target="_blank" rel="noopener">Full publication list on Google Scholar &rarr;</a>
+            </p>
+          </div>
+
+          <div class="research-box">
+            <h3>Education &amp; Credentials</h3>
+            <ul class="pub-list">
+              <li><strong>PhD, Physics &amp; Chemistry</strong> — University of Crete (2000–2004)</li>
+              <li><strong>Postdoctoral Research Scholar</strong> — Northwestern University (2009–2011)</li>
+              <li><strong>BSc, Physics (Minor: Microelectronics)</strong> — University of Crete (1995–1999)</li>
+              <li><strong>Patents:</strong> 3 granted, 3 pending across thermal comfort ML, physiological sensing, and thermoelectric cooling products.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-cta">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">Let's Talk</p>
+          <h2>Exploring a part-time data science partner or technical advisor?</h2>
+          <p class="section-sub">
+            I'm selectively taking on remote consulting, fractional leadership, and architecture-review conversations. Send a brief note about the problem you're solving.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a href="https://www.linkedin.com/in/yiannis-androulakis" target="_blank" rel="noopener" class="btn btn-primary">Connect on LinkedIn</a>
+          <a href="https://github.com/codeja3" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Ioannis (Yiannis) Androulakis · Remote / US Eastern Time</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/yiannis-androulakis" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/codeja3" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://scholar.google.com/citations?hl=en&user=a65ig8QAAAAJ&view_op=list_works" target="_blank" rel="noopener">Google Scholar</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+    const toggle = document.querySelector('.menu-toggle');
+    const mobileNav = document.getElementById('mobile-nav');
+    if (toggle && mobileNav) {
+      toggle.addEventListener('click', () => {
+        const expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!expanded));
+        mobileNav.hidden = expanded;
+      });
+      mobileNav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          toggle.setAttribute('aria-expanded', 'false');
+          mobileNav.hidden = true;
+        });
+      });
+    }
+  </script>
+</body>
 </html>

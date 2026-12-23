@@ -1,19 +1,20 @@
-# Data Science Portfolio.
+# Redesigned Portfolio (`codeja3.github.io`)
 
-A repo of data science projects completed for educational purposes, fun, and practice. All projects were completed using Jupyter Notebooks and Python and exported to html and uploaded here. 
+Zero-build static site positioned for **remote fractional data science, consulting, and technical advisory**.
 
-A more visually and aesthetically pleasing experience can be found [here](https://codeja3.github.io). The web page design was made possible by the generocity of @ajlkn and [HTML5 UP](https://html5up.net/).
+## Files
+- `index.html` — Single-page portfolio featuring hero, impact strip, consulting offerings, industry case studies, 2025–2026 GitHub projects (with 2021 notebooks tucked into an archive section), publications/patents, and contact CTA.
+- `styles.css` — Responsive editorial styling with no animation-hiding traps (hero renders immediately).
 
-## Overview of contents  
+## Before Deploying
+- `resume.pdf` — optionally upload your sanitized PDF resume (no work email) to the repo root, or remove the **Download Resume** button in `index.html` if you prefer resume-by-request via LinkedIn.
+- Contact is routed through LinkedIn (`https://www.linkedin.com/in/yiannis-androulakis`) with no public email exposed.
 
-### Machine Learning
+## Deploy to GitHub Pages
+Copy `index.html` and `styles.css` into the root of your `codeja3/codeja3.github.io` repository, keeping your existing `*.html` archive notebooks so existing links continue to work:
 
-----
-
-[Compressive strength of concrete](https://codeja3.github.io/concrete_data.html): a demonstration of how pipelines from the scikit learn library can be used to quickly examine multiple out-of-the-box algorithms and choose the best performing one for further fine tuning.  
-
-### Statistics 
-
-----
-
-[Diabetes prevalence](https://codeja3.github.io/diabetes_prevalence_NCD.html): can you always rely on p-value of hypothesis testing to make judgements? This is a useful demo of effect size and why it matters. 
+```bash
+git add index.html styles.css
+git commit -m "Redesign portfolio for consulting and applied AI advisory"
+git push origin main
+```
